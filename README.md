@@ -1,14 +1,16 @@
 # leetcode-company-wise-problems
 
+> Lists of company wise questions available on leetcode premium. Every csv file in the companies directory corresponds to a list of questions on leetcode for a...
+
 ## About
 
 Lists of company wise questions available on leetcode premium. Every csv file in the companies directory corresponds to a list of questions on leetcode for a specific company based on the leetcode company tags. Updated as of 20 June, 2025
 
-- **Main language:** mixed or unknown
-- **Origin:** This repository is a fork of another project.
-- **Last updated:** 2025-06-20
+## Tech stack
 
-## Files
+- **Main language:** not detected
+
+## Project structure
 
 - `.gitignore`
 - `AMD/`
@@ -482,9 +484,17 @@ Lists of company wise questions available on leetcode premium. Every csv file in
 - `thoughtspot/`
 - `zeta suite/`
 
+## Getting started
+
+Run instructions are not written yet. Check the files listed above.
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
 
 ## Original notes
 
